@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Interval Timer</string>
+    <string name="app_title">Interval Timer</string>
+    <string name="activeTime_label">运动</string>
+    <string name="restTime_label">休息</string>
+    <string name="btn_settings">设置</string>
+    <string name="btn_start">开始</string>
+    <string name="btn_pause">暂停</string>
+    <string name="btn_stop">停止</string>
+    <string name="btn_resume">继续</string>
+    <string name="setCount">%1$d</string>
+    <string name="set">组</string>
+    <string name="decrease_active_time">减少运动时间</string>
+    <string name="increase_active_time">增加运动时间</string>
+    <string name="decrease_rest_time">减少休息时间</string>
+    <string name="increase_rest_time">增加休息时间</string>
+    <string name="prepareTime_label">准备</string>
+    <string name="sets_label">组数</string>
+    <string name="decrease_sets">减少组数</string>
+    <string name="increase_sets">增加组数</string>
+</resources>
